@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "displayVersion": "V-2.0",
+  "notes": "ZapZoD Prime Version 2.0: update popup system with GitHub/Drive download choice, 5 login slots per AI, full ZapZoD Studio agency branding.",
+  "githubUrl": "https://github.com/ZapZodStudio/zapzod-prime/releases/download/v2.0/ZapZoDPrime-V2.0-Setup.exe",
+  "driveUrl": "https://drive.usercontent.google.com/download?id=1uHO4KxnCsloxDadebikb85AFqlIpKT94&export=download&confirm=t",
+  "sha256": "65781fe941727f91099de3c8c5779ed6e1005cde744e725bd364495e12ef9787",
+  "sizeBytes": 75166804,
+  "releasedAt": "2026-12-27"
+}
